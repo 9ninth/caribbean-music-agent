@@ -1,0 +1,59 @@
+{
+  "genre": "salsa",
+  "level": "beginner",
+  "title": "Intro to Salsa Rhythm",
+  "duration_min": 45,
+  "steps": [
+    {
+      "order": 1,
+      "title": "Understand the clave",
+      "description": "The clave is the backbone of salsa. Listen to the 3-2 son clave pattern.",
+      "action": "listen_isolated",
+      "instrument": "clave",
+      "sam_prompt": "clave",
+      "duration_sec": 120
+    },
+    {
+      "order": 2,
+      "title": "Hear the conga tumbao",
+      "description": "Isolate the conga and count the pattern over the clave.",
+      "action": "listen_isolated",
+      "instrument": "conga",
+      "sam_prompt": "conga drum",
+      "duration_sec": 180
+    },
+    {
+      "order": 3,
+      "title": "Count the bass tumbao",
+      "description": "Listen to how the bass plays on the 'and' of beat 2 and beat 4.",
+      "action": "listen_isolated",
+      "instrument": "bass",
+      "sam_prompt": "bass guitar",
+      "duration_sec": 180
+    },
+    {
+      "order": 4,
+      "title": "Practice piano montuno",
+      "description": "The piano plays a syncopated pattern called montuno. Listen and tap along.",
+      "action": "listen_isolated",
+      "instrument": "piano",
+      "sam_prompt": "piano",
+      "duration_sec": 180
+    }
+  ],
+  "reference_track": "",
+  "quiz": [
+    {
+      "q": "What instrument provides the rhythmic backbone of salsa?",
+      "a": "clave"
+    },
+    {
+      "q": "How many beats does the son clave pattern span?",
+      "a": "4"
+    },
+    {
+      "q": "What is the piano pattern in salsa called?",
+      "a": "montuno"
+    }
+  ]
+}

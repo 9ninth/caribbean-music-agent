@@ -1,0 +1,139 @@
+{
+  "salsa": {
+    "instruments": [
+      "conga drum",
+      "bongo drum",
+      "timbales",
+      "clave",
+      "piano",
+      "bass guitar",
+      "brass section",
+      "vocals"
+    ],
+    "tempo_bpm": [
+      150,
+      200
+    ],
+    "time_signature": "4/4",
+    "key_pattern": "clave 3-2 son",
+    "description": "Afro-Cuban dance music with layered percussion and piano montunos.",
+    "sam_prompts": {
+      "conga": "conga drum",
+      "bongo": "bongo drum",
+      "clave": "clave",
+      "piano": "piano",
+      "bass": "bass guitar",
+      "horns": "brass section"
+    }
+  },
+  "merengue": {
+    "instruments": [
+      "guira",
+      "tambora",
+      "accordion",
+      "bass guitar",
+      "saxophone"
+    ],
+    "tempo_bpm": [
+      120,
+      160
+    ],
+    "time_signature": "2/4",
+    "description": "Dominican dance music with fast merengue rhythm.",
+    "sam_prompts": {
+      "guira": "guira scraping",
+      "tambora": "tambora drum",
+      "accordion": "accordion",
+      "bass": "bass guitar",
+      "sax": "saxophone"
+    }
+  },
+  "bachata": {
+    "instruments": [
+      "requinto guitar",
+      "segunda guitar",
+      "bass guitar",
+      "guira",
+      "bongo drum"
+    ],
+    "tempo_bpm": [
+      120,
+      140
+    ],
+    "time_signature": "4/4",
+    "description": "Romantic Dominican music with interweaving guitars and soft bongos.",
+    "sam_prompts": {
+      "requinto": "lead guitar",
+      "segunda": "rhythm guitar",
+      "bass": "bass guitar",
+      "guira": "guira scraping",
+      "bongo": "bongo drum"
+    }
+  },
+  "soca": {
+    "instruments": [
+      "brass section",
+      "keyboards",
+      "bass guitar",
+      "drum kit",
+      "vocals"
+    ],
+    "tempo_bpm": [
+      115,
+      160
+    ],
+    "time_signature": "4/4",
+    "description": "Trinidadian carnival music derived from calypso with heavy bass and brass.",
+    "sam_prompts": {
+      "brass": "brass section",
+      "keys": "keyboard",
+      "bass": "bass guitar",
+      "drums": "drum kit"
+    }
+  },
+  "calypso": {
+    "instruments": [
+      "steel pan",
+      "guitar",
+      "bass guitar",
+      "drum kit",
+      "vocals",
+      "trumpet"
+    ],
+    "tempo_bpm": [
+      100,
+      140
+    ],
+    "time_signature": "4/4",
+    "description": "Afro-Caribbean storytelling music from Trinidad featuring steel drums.",
+    "sam_prompts": {
+      "steel_pan": "steel pan",
+      "guitar": "guitar",
+      "bass": "bass guitar",
+      "drums": "drum kit",
+      "trumpet": "trumpet"
+    }
+  },
+  "reggaeton": {
+    "instruments": [
+      "drum machine",
+      "bass guitar",
+      "synthesizer",
+      "vocals",
+      "snare drum"
+    ],
+    "tempo_bpm": [
+      80,
+      100
+    ],
+    "time_signature": "4/4",
+    "key_pattern": "dembow riddim",
+    "description": "Puerto Rican genre blending hip-hop, reggae dancehall, and Latin rhythms.",
+    "sam_prompts": {
+      "drums": "drum machine",
+      "bass": "bass guitar",
+      "synth": "synthesizer",
+      "snare": "snare drum"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/
+*.wav
+*.mp3
+.hf_cache/
+pytest_cache/
+__pypackages__/
+dist/
+build/
+*.egg-info/

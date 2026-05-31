@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "caribbean-music-agent"
+version = "0.1.0"
+description = "Caribbean Music Instructor Agent using Meta SAM Audio"
+requires-python = ">=3.11"
+dependencies = [
+    "sam_audio",
+    "torchaudio>=2.1",
+    "librosa>=0.10",
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.27",
+    "pydantic>=2.0",
+    "numpy",
+    "soundfile",
+    "ffmpeg-python",
+    "openai>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "httpx", "ruff"]
+
+[project.scripts]
+caribbean-agent = "src.tutor.api:start"
