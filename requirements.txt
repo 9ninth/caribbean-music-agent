@@ -1,0 +1,37 @@
+# Caribbean Music Instructor Agent
+# Python 3.11+ | NVIDIA GPU with CUDA required
+#
+# Install on Windows:
+#   pip install -r requirements.txt
+#
+# Install on Linux/Mac:
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+
+# === Audio Separation (Meta SAM Audio) ===
+sam_audio
+torchaudio>=2.1.0
+
+# === Audio Analysis & Processing ===
+librosa>=0.10.0
+soundfile>=0.12.0
+ffmpeg-python>=0.2.0
+numpy>=1.24.0
+
+# === API Server ===
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.0.0
+
+# === LLM Tutor ===
+openai>=1.0.0
+
+# === Development & Testing ===
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+httpx>=0.24.0
+
+# === (Phase 2 — Note Transcription) ===
+# basic-pitch>=0.4.0
+# music21>=9.0.0
+# midly>=0.5.0
